@@ -1,3 +1,8 @@
+> [!WARNING]
+> **This repository is archived and no longer maintained.**
+>
+> I'm moving on to other interests. AI is advancing quickly, and there are better agents on the market now. This project is preserved for historical reference only, and issues and pull requests will not be addressed. Thanks to everyone who contributed.
+
 # NannyAPI
 
 <p align="center">
